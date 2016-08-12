@@ -1,0 +1,1 @@
+characteristics of MoneyGoRound account class
